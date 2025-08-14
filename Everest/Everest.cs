@@ -1,12 +1,11 @@
 using System;
-using Fuji;
-using Matterhorn;
+// Use fully qualified names for the libraries
 class Everest{
 
     public static bool Check(string str)
     {
-        FujiLibrary fuji = new FujiLibrary();
-        MatterhornLibrary matterhorn = new MatterhornLibrary();
+        var fuji = new Fuji.FujiLibrary();
+        var matterhorn = new Matterhorn.MatterhornLibrary();
         return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
     }
     
